@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "342864514109",
+    "project_id": "safesteps-32a99",
+    "storage_bucket": "safesteps-32a99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342864514109:android:3638364b98ad48afde2e54",
+        "android_client_info": {
+          "package_name": "com.example.safesteps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "342864514109-bcdnerm9p5sjcrgds423b4109sn1uduv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7lqyLGSfLTcX-Pch7fuVIzqEwmDF3XDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "342864514109-bcdnerm9p5sjcrgds423b4109sn1uduv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "342864514109-4v974743jrdtiv5389fb7g0haq77sjqh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.safesteps"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
